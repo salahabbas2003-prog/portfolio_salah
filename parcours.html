@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parcours | Portfolio – Salaheddine Abbas</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.two-col { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 4rem; align-items: start; }
+@media(max-width:768px){ .two-col{ grid-template-columns:1fr; gap:2.5rem; } }
+
+/* Timeline */
+.timeline { position: relative; padding-left: 2rem; }
+.timeline::before {
+  content:''; position:absolute; left:6px; top:6px; bottom:6px;
+  width:1px; background: linear-gradient(to bottom, var(--accent), transparent);
+}
+.tl-item { position: relative; margin-bottom: 2.5rem; }
+.tl-item:last-child { margin-bottom: 0; }
+.tl-dot {
+  position: absolute; left: -2rem; top: 4px;
+  width: 13px; height: 13px; border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px rgba(77,163,255,0.2), 0 0 0 6px rgba(77,163,255,0.07);
+}
+.tl-year {
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--accent);
+  margin-bottom: 0.35rem;
+}
+.tl-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1rem; font-weight: 700;
+  color: var(--white); margin-bottom: 0.2rem;
+}
+.tl-org { font-size: 0.82rem; color: var(--mid); margin-bottom: 0.5rem; }
+.tl-desc { font-size: 0.85rem; color: var(--gray); line-height: 1.7; }
+
+/* Profile card */
+.profile-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius); overflow: hidden;
+  position: sticky; top: calc(var(--nav-h) + 2rem);
+}
+.profile-header {
+  padding: 2rem; background: linear-gradient(135deg, var(--blue) 0%, rgba(46,117,182,0.4) 100%);
+  border-bottom: 1px solid var(--border); text-align: center;
+}
+.profile-avatar {
+  width: 80px; height: 80px; border-radius: 50%;
+  background: rgba(77,163,255,0.2); border: 2px solid var(--accent);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Syne', sans-serif; font-size: 1.8rem; font-weight: 800;
+  color: var(--accent); margin: 0 auto 1rem;
+}
+.profile-name { font-family:'Syne',sans-serif; font-size:1.1rem; font-weight:800; color:var(--white); }
+.profile-role { font-size:0.8rem; color:var(--light); margin-top:0.3rem; }
+.profile-body { padding: 1.5rem; }
+.profile-item {
+  display: flex; align-items: flex-start; gap: 0.75rem;
+  padding: 0.65rem 0; border-bottom: 1px solid var(--border);
+  font-size: 0.84rem;
+}
+.profile-item:last-child { border-bottom: none; }
+.pi-icon { font-size: 1rem; flex-shrink: 0; margin-top: 1px; }
+.pi-label { font-size: 0.7rem; text-transform:uppercase; letter-spacing:0.08em; color: var(--accent); margin-bottom: 0.1rem; }
+.pi-val { color: var(--text); font-weight: 400; }
+
+/* Lang dots */
+.lang-row { display:flex; justify-content:space-between; align-items:center; padding:0.5rem 0; border-bottom:1px solid var(--border); font-size:0.85rem; }
+.lang-row:last-child{ border-bottom:none; }
+.lang-name { color:var(--text); }
+.ldots { display:flex; gap:4px; }
+.ld { width:9px; height:9px; border-radius:50%; }
+.ld.on { background:var(--accent); }
+.ld.off { background:rgba(255,255,255,0.1); border:1px solid var(--border); }
+</style>
+</head>
+<body>
+<script src="../js/nav.js"></script>
+<div class="page">
+<div class="container">
+
+  <!-- Page header -->
+  <div class="page-hero anim">
+    <p class="page-label">Qui suis-je</p>
+    <h1 class="page-title">Mon <span>parcours</span></h1>
+    <p class="page-subtitle">Formation, expériences professionnelles et présentation personnelle.</p>
+  </div>
+
+  <div class="two-col">
+
+    <!-- LEFT: Timeline -->
+    <div>
+      <h2 style="font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:2rem;" class="anim">
+        🎓 Cursus académique &amp; professionnel
+      </h2>
+
+      <div class="timeline">
+        <div class="tl-item anim">
+          <div class="tl-dot"></div>
+          <div class="tl-year">Sept. 2024 – Aujourd'hui</div>
+          <div class="tl-title">BTS SIO option SISR — En alternance</div>
+          <div class="tl-org">ENSITECH · 1 Rue Saint-Sébastien, 13006 Marseille</div>
+          <div class="tl-desc">Formation en Solutions d'Infrastructures, Systèmes et Réseaux. Rythme 3 jours en entreprise / 2 jours en formation. Alternance chez Domismart (Rennes).</div>
+        </div>
+
+        <div class="tl-item anim">
+          <div class="tl-dot"></div>
+          <div class="tl-year">2023 – 2024</div>
+          <div class="tl-title">Licence 1 MIASHS</div>
+          <div class="tl-org">Aix-Marseille Université</div>
+          <div class="tl-desc">Mathématiques et Informatique Appliquées aux Sciences Humaines et Sociales. Formation analytique mêlant mathématiques, informatique et traitement de données. Développement d'une capacité de raisonnement et de résolution de problèmes.</div>
+        </div>
+
+        <div class="tl-item anim">
+          <div class="tl-dot"></div>
+          <div class="tl-year">2022</div>
+          <div class="tl-title">Baccalauréat Général</div>
+          <div class="tl-org">Lycée Marcel Pagnol · Marseille</div>
+          <div class="tl-desc">Obtention du baccalauréat général, suivi d'une année de remise à niveau pour consolider les bases et préparer l'orientation vers l'enseignement supérieur.</div>
+        </div>
+
+        <div class="tl-item anim">
+          <div class="tl-dot"></div>
+          <div class="tl-year">2021 – 2023</div>
+          <div class="tl-title">La Poste — Expérience professionnelle</div>
+          <div class="tl-org">Marseille</div>
+          <div class="tl-desc">Plusieurs postes occupés : chargé de clientèle, livreur, facteur. Développement de compétences humaines essentielles : relation client, organisation, gestion de situations complexes, rigueur et autonomie.</div>
+        </div>
+      </div>
+
+      <!-- Compétences techniques -->
+      <h2 style="font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin:3rem 0 1.5rem;" class="anim">
+        🛠 Compétences techniques
+      </h2>
+
+      <div class="grid-2 anim" style="gap:1rem;margin-bottom:2rem;">
+        <div class="card" style="padding:1.2rem;">
+          <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:0.8rem;">Systèmes</div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.4rem;">
+            <span class="tech-pill">Windows Server</span>
+            <span class="tech-pill">Active Directory</span>
+            <span class="tech-pill">Linux Ubuntu</span>
+            <span class="tech-pill">PROXMOX</span>
+            <span class="tech-pill">VMware</span>
+          </div>
+        </div>
+        <div class="card" style="padding:1.2rem;">
+          <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:0.8rem;">Réseaux</div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.4rem;">
+            <span class="tech-pill">VLAN</span>
+            <span class="tech-pill">Switch Netgear/Zyxell</span>
+            <span class="tech-pill">Wi-Fi UniFi</span>
+            <span class="tech-pill">Packet Tracer</span>
+            <span class="tech-pill">TCP/IP</span>
+          </div>
+        </div>
+        <div class="card" style="padding:1.2rem;">
+          <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:0.8rem;">Outils métier</div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.4rem;">
+            <span class="tech-pill">Odoo</span>
+            <span class="tech-pill">TeamViewer</span>
+            <span class="tech-pill">GLPI</span>
+            <span class="tech-pill">ZABBIX</span>
+            <span class="tech-pill">XIVO</span>
+          </div>
+        </div>
+        <div class="card" style="padding:1.2rem;">
+          <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:0.8rem;">Scripting</div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.4rem;">
+            <span class="tech-pill">Bash / SH</span>
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">PowerShell</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Profile card -->
+    <div>
+      <div class="profile-card anim">
+        <div class="profile-header">
+          <div class="profile-avatar">SA</div>
+          <div class="profile-name">Salaheddine Abbas</div>
+          <div class="profile-role">BTS SIO SISR · Alternant Domismart</div>
+        </div>
+        <div class="profile-body">
+          <div class="profile-item">
+            <span class="pi-icon">📅</span>
+            <div><div class="pi-label">Date de naissance</div><div class="pi-val">16 juin 2003</div></div>
+          </div>
+          <div class="profile-item">
+            <span class="pi-icon">📍</span>
+            <div><div class="pi-label">Ville</div><div class="pi-val">Marseille (13)</div></div>
+          </div>
+          <div class="profile-item">
+            <span class="pi-icon">🎓</span>
+            <div><div class="pi-label">Formation</div><div class="pi-val">BTS SIO SISR — ENSITECH</div></div>
+          </div>
+          <div class="profile-item">
+            <span class="pi-icon">🏢</span>
+            <div><div class="pi-label">Entreprise</div><div class="pi-val">Domismart — Rennes</div></div>
+          </div>
+          <div class="profile-item">
+            <span class="pi-icon">📧</span>
+            <div><div class="pi-label">Email</div><div class="pi-val">salah.abbas2003@gmail.com</div></div>
+          </div>
+          <div class="profile-item">
+            <span class="pi-icon">📱</span>
+            <div><div class="pi-label">Téléphone</div><div class="pi-val">07 83 44 57 24</div></div>
+          </div>
+          <div class="profile-item">
+            <span class="pi-icon">🎫</span>
+            <div><div class="pi-label">N° Candidat</div><div class="pi-val">02542582044</div></div>
+          </div>
+
+          <!-- Langues -->
+          <div style="margin-top:1.2rem;padding-top:1rem;border-top:1px solid var(--border);">
+            <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:0.8rem;">Langues</div>
+            <div class="lang-row"><span class="lang-name">Français</span><div class="ldots"><div class="ld on"></div><div class="ld on"></div><div class="ld on"></div><div class="ld on"></div><div class="ld on"></div></div></div>
+            <div class="lang-row"><span class="lang-name">Arabe</span><div class="ldots"><div class="ld on"></div><div class="ld on"></div><div class="ld on"></div><div class="ld on"></div><div class="ld on"></div></div></div>
+            <div class="lang-row"><span class="lang-name">Anglais</span><div class="ldots"><div class="ld on"></div><div class="ld on"></div><div class="ld on"></div><div class="ld off"></div><div class="ld off"></div></div></div>
+            <div class="lang-row"><span class="lang-name">Espagnol</span><div class="ldots"><div class="ld on"></div><div class="ld on"></div><div class="ld off"></div><div class="ld off"></div><div class="ld off"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end two-col -->
+
+  <div style="height:80px;"></div>
+</div><!-- end container -->
+
+<footer>
+  <div class="footer-left"><p>© 2025 Salaheddine Abbas — BTS SIO SISR · ENSITECH Marseille</p></div>
+  <div class="footer-right">
+    <a href="../index.html">Accueil</a>
+    <a href="https://www.linkedin.com/in/salaheddine-abbas13/" target="_blank">LinkedIn</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+</div>
+<script src="../js/shared.js"></script>
+</body>
+</html>

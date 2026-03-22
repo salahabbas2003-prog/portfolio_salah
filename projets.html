@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projets | Portfolio – Salaheddine Abbas</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.projet-block {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 16px; overflow: hidden;
+  margin-bottom: 2.5rem;
+}
+.projet-band {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.5rem 2rem; border-bottom: 1px solid var(--border);
+  background: linear-gradient(135deg, rgba(46,117,182,0.1) 0%, transparent 100%);
+}
+.pb-left { display: flex; align-items: center; gap: 1.2rem; }
+.proj-num {
+  font-family: 'Syne', sans-serif;
+  font-size: 2.5rem; font-weight: 800;
+  color: rgba(77,163,255,0.15); line-height: 1;
+}
+.proj-meta .tag { margin-bottom: 0.4rem; display: block; }
+.proj-meta h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.3rem; font-weight: 800;
+  color: var(--white); line-height: 1.25;
+}
+.proj-period { font-size: 0.8rem; color: var(--gray); margin-top: 0.25rem; }
+.proj-badge {
+  font-size: 0.8rem; font-weight: 500;
+  color: var(--accent); border: 1px solid rgba(77,163,255,0.3);
+  padding: 0.4rem 1rem; border-radius: 100px;
+}
+
+.projet-body { padding: 2rem; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2.5rem; }
+@media(max-width:768px){ .projet-body{ grid-template-columns:1fr; } }
+
+.steps { display: flex; flex-direction: column; gap: 1rem; margin-top: 1.2rem; }
+.step {
+  display: flex; gap: 1rem; align-items: flex-start;
+  background: rgba(255,255,255,0.02); border: 1px solid var(--border);
+  border-radius: 8px; padding: 0.9rem 1.1rem;
+}
+.step-n {
+  width: 26px; height: 26px; border-radius: 50%;
+  background: rgba(77,163,255,0.15); color: var(--accent);
+  font-size: 0.75rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.step-text h4 { font-size: 0.88rem; font-weight: 600; color: var(--text); margin-bottom: 0.2rem; }
+.step-text p  { font-size: 0.8rem; color: var(--gray); line-height: 1.55; }
+
+.proj-sidebar { display: flex; flex-direction: column; gap: 1rem; }
+.ps-block { background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 10px; padding: 1.2rem; }
+.ps-title { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.75rem; }
+.comp-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.comp-badge {
+  font-size: 0.75rem; font-weight: 500; color: var(--mid);
+  border: 1px solid rgba(46,117,182,0.3); padding: 0.25rem 0.65rem; border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<script src="../js/nav.js"></script>
+<div class="page">
+<div class="container">
+
+  <div class="page-hero anim">
+    <p class="page-label">Réalisations professionnelles</p>
+    <h1 class="page-title">Mes <span>projets</span></h1>
+    <p class="page-subtitle">Deux projets majeurs menés en alternance chez Domismart, de décembre 2024 à mars 2026.</p>
+  </div>
+
+  <!-- ── PROJET 1 ──────────────────────────────────────────── -->
+  <div class="projet-block anim">
+    <div class="projet-band">
+      <div class="pb-left">
+        <div class="proj-num">01</div>
+        <div class="proj-meta">
+          <span class="tag">Déploiement · POS · Support</span>
+          <h2>Déploiement du système de caisse Breeze<br>dans les restaurants Subway</h2>
+          <p class="proj-period">Décembre 2024 – Décembre 2025</p>
+        </div>
+      </div>
+      <div class="proj-badge">Mission à distance</div>
+    </div>
+    <div class="projet-body">
+      <div>
+        <p style="font-size:0.92rem;color:var(--gray);line-height:1.8;margin-bottom:1.2rem;">
+          Dans le cadre d'une migration nationale initiée par Subway France, les restaurants partenaires de Domismart ont progressivement remplacé leur ancien système d'encaissement par la solution <strong style="color:var(--text)">Breeze sur terminaux Android</strong>. J'ai assuré le déploiement à distance de cette nouvelle solution dans plusieurs dizaines de restaurants.
+        </p>
+        <p style="font-size:0.92rem;color:var(--gray);line-height:1.8;margin-bottom:1.5rem;">
+          Mon rôle consistait à accompagner les restaurateurs par téléphone, de l'installation matérielle jusqu'à la mise en production complète, en passant par la configuration et les tests.
+        </p>
+
+        <h3 style="font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;color:var(--white);margin-bottom:0.5rem;">Déroulement du déploiement</h3>
+        <div class="steps">
+          <div class="step">
+            <div class="step-n">1</div>
+            <div class="step-text">
+              <h4>Mise en réseau des équipements</h4>
+              <p>Accompagnement à distance pour le branchement du routeur Breeze, connexion du terminal Android au réseau Ethernet et vérification de la connectivité Internet.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">2</div>
+            <div class="step-text">
+              <h4>Prise de contrôle à distance &amp; mise à jour</h4>
+              <p>Connexion au terminal via TeamViewer. Mise à jour de l'application Breeze vers la dernière version. Vérification de la configuration générale.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">3</div>
+            <div class="step-text">
+              <h4>Paramétrage du système d'encaissement</h4>
+              <p>Vérification et mise à jour des prix produits, taux de TVA, paramètres d'impression des tickets. Tests de l'imprimante, du tiroir-caisse et de l'interface.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">4</div>
+            <div class="step-text">
+              <h4>Intégration des plateformes de livraison</h4>
+              <p>Configuration d'Uber Eats et Deliveroo dans l'application Breeze. Tests de bout en bout pour valider l'affichage des commandes en temps réel.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">5</div>
+            <div class="step-text">
+              <h4>Validation &amp; documentation</h4>
+              <p>Jeu de tests complet, formation rapide du gérant, documentation de l'intervention dans Odoo (ticketing) et clôture du ticket.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-sidebar">
+        <div class="ps-block">
+          <div class="ps-title">Informations</div>
+          <div class="kv">
+            <div class="kv-row"><span class="kv-key">Période</span><span class="kv-val">Déc. 2024 – Déc. 2025</span></div>
+            <div class="kv-row"><span class="kv-key">Type</span><span class="kv-val">Déploiement à distance</span></div>
+            <div class="kv-row"><span class="kv-key">Périmètre</span><span class="kv-val">Subway France</span></div>
+            <div class="kv-row"><span class="kv-key">Outil support</span><span class="kv-val">TeamViewer</span></div>
+            <div class="kv-row"><span class="kv-key">Ticketing</span><span class="kv-val">Odoo</span></div>
+          </div>
+        </div>
+        <div class="ps-block">
+          <div class="ps-title">Technologies</div>
+          <div class="comp-badges">
+            <span class="comp-badge">Android</span>
+            <span class="comp-badge">Breeze POS</span>
+            <span class="comp-badge">TeamViewer</span>
+            <span class="comp-badge">Ethernet</span>
+            <span class="comp-badge">Uber Eats API</span>
+            <span class="comp-badge">Deliveroo</span>
+            <span class="comp-badge">Odoo</span>
+          </div>
+        </div>
+        <div class="ps-block">
+          <div class="ps-title">Compétences BTS</div>
+          <div class="comp-badges">
+            <span class="comp-badge">Gérer le patrimoine info.</span>
+            <span class="comp-badge">Répondre aux incidents</span>
+            <span class="comp-badge">Mettre à disposition un service</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── PROJET 2 ──────────────────────────────────────────── -->
+  <div class="projet-block anim">
+    <div class="projet-band">
+      <div class="pb-left">
+        <div class="proj-num">02</div>
+        <div class="proj-meta">
+          <span class="tag">Déploiement · HACCP · Formation</span>
+          <h2>Déploiement de la solution HACCP Secureat<br>dans plusieurs restaurants</h2>
+          <p class="proj-period">Septembre 2024 – Mars 2026</p>
+        </div>
+      </div>
+      <div class="proj-badge">Sur site &amp; à distance</div>
+    </div>
+    <div class="projet-body">
+      <div>
+        <p style="font-size:0.92rem;color:var(--gray);line-height:1.8;margin-bottom:1.2rem;">
+          La réglementation impose à tous les restaurants la méthode <strong style="color:var(--text)">HACCP</strong> (Hazard Analysis and Critical Control Points) pour garantir la sécurité sanitaire. Domismart propose <strong style="color:var(--text)">Secureat</strong> pour numériser ces obligations. J'ai déployé cette solution dans plusieurs franchises Subway.
+        </p>
+        <p style="font-size:0.92rem;color:var(--gray);line-height:1.8;margin-bottom:1.5rem;">
+          Ce projet combinait installation technique sur site, configuration back-office et formation des utilisateurs finaux (gérants et employés).
+        </p>
+
+        <h3 style="font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;color:var(--white);margin-bottom:0.5rem;">Déroulement du déploiement</h3>
+        <div class="steps">
+          <div class="step">
+            <div class="step-n">1</div>
+            <div class="step-text">
+              <h4>Préparation des tablettes</h4>
+              <p>Mise à jour Android, installation de l'application Secureat, fond d'écran personnalisé, configuration de TeamViewer Host pour l'assistance à distance.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">2</div>
+            <div class="step-text">
+              <h4>Configuration back-office Secureat</h4>
+              <p>Création des comptes utilisateurs, configuration de la base de données restaurant (équipements, produits, procédures), paramétrage des alertes de température.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">3</div>
+            <div class="step-text">
+              <h4>Installation physique sur site</h4>
+              <p>Fixation du support inox pour la tablette, installation de l'imprimante thermique Brother, connexion Bluetooth ou câble RJ45 selon le modèle.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">4</div>
+            <div class="step-text">
+              <h4>Formation des utilisateurs</h4>
+              <p>Formation gérants et employés : saisie des relevés de température, validation des procédures HACCP, impression des étiquettes de datage.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">5</div>
+            <div class="step-text">
+              <h4>Tests de validation &amp; mise en service</h4>
+              <p>Simulation complète de relevé de température, test d'impression, vérification de la synchronisation back-office, test des alertes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-sidebar">
+        <div class="ps-block">
+          <div class="ps-title">Informations</div>
+          <div class="kv">
+            <div class="kv-row"><span class="kv-key">Période</span><span class="kv-val">Sept. 2024 – Mars 2026</span></div>
+            <div class="kv-row"><span class="kv-key">Type</span><span class="kv-val">Sur site + à distance</span></div>
+            <div class="kv-row"><span class="kv-key">Périmètre</span><span class="kv-val">Subway + autres franchises</span></div>
+            <div class="kv-row"><span class="kv-key">Matériel</span><span class="kv-val">Tablette Android + Brother</span></div>
+            <div class="kv-row"><span class="kv-key">Connexion</span><span class="kv-val">Bluetooth / RJ45</span></div>
+          </div>
+        </div>
+        <div class="ps-block">
+          <div class="ps-title">Technologies</div>
+          <div class="comp-badges">
+            <span class="comp-badge">Android</span>
+            <span class="comp-badge">Secureat</span>
+            <span class="comp-badge">Brother Thermal</span>
+            <span class="comp-badge">Bluetooth</span>
+            <span class="comp-badge">RJ45</span>
+            <span class="comp-badge">TeamViewer Host</span>
+            <span class="comp-badge">HACCP</span>
+          </div>
+        </div>
+        <div class="ps-block">
+          <div class="ps-title">Compétences BTS</div>
+          <div class="comp-badges">
+            <span class="comp-badge">Gérer le patrimoine info.</span>
+            <span class="comp-badge">Répondre aux incidents</span>
+            <span class="comp-badge">Mettre à disposition un service</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="height:60px;"></div>
+</div>
+
+<footer>
+  <div class="footer-left"><p>© 2025 Salaheddine Abbas — BTS SIO SISR · ENSITECH Marseille</p></div>
+  <div class="footer-right">
+    <a href="../index.html">Accueil</a>
+    <a href="https://www.linkedin.com/in/salaheddine-abbas13/" target="_blank">LinkedIn</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+</div>
+<script src="../js/shared.js"></script>
+</body>
+</html>

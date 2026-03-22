@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Portfolio – Salaheddine Abbas</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.contact-layout { display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:start; }
+@media(max-width:768px){ .contact-layout{ grid-template-columns:1fr; gap:2rem; } }
+
+.contact-link {
+  display:flex; align-items:center; gap:1.1rem;
+  background:var(--card); border:1px solid var(--border);
+  border-radius:var(--radius); padding:1.2rem 1.4rem;
+  text-decoration:none;
+  transition: border-color 0.2s, transform 0.2s;
+  margin-bottom:1rem;
+}
+.contact-link:last-child { margin-bottom:0; }
+.contact-link:hover { border-color:var(--border2); transform:translateX(5px); }
+.cl-icon { width:44px; height:44px; border-radius:9px; background:rgba(77,163,255,0.1); display:flex; align-items:center; justify-content:center; font-size:1.2rem; flex-shrink:0; }
+.cl-label { font-size:0.7rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); margin-bottom:0.1rem; }
+.cl-val { font-size:0.9rem; color:var(--text); font-weight:500; }
+
+.addr-grid { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-top:2rem; }
+.addr-card { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:1.4rem; }
+.addr-card h4 { font-family:'Syne',sans-serif; font-size:0.85rem; font-weight:700; color:var(--accent); margin-bottom:0.6rem; }
+.addr-card p { font-size:0.83rem; color:var(--gray); line-height:1.65; }
+</style>
+</head>
+<body>
+<script src="../js/nav.js"></script>
+<div class="page">
+<div class="container">
+
+  <div class="page-hero anim">
+    <p class="page-label">Contact</p>
+    <h1 class="page-title">Me <span>contacter</span></h1>
+    <p class="page-subtitle">Pour toute question concernant mon parcours, mes projets ou mon alternance.</p>
+  </div>
+
+  <div class="contact-layout">
+
+    <div>
+      <h2 style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--white);margin-bottom:1.5rem;" class="anim">Coordonnées</h2>
+
+      <div class="anim">
+        <a href="mailto:salah.abbas2003@gmail.com" class="contact-link">
+          <div class="cl-icon">✉️</div>
+          <div><div class="cl-label">Email</div><div class="cl-val">salah.abbas2003@gmail.com</div></div>
+        </a>
+        <a href="https://www.linkedin.com/in/salaheddine-abbas13/" target="_blank" class="contact-link">
+          <div class="cl-icon">💼</div>
+          <div><div class="cl-label">LinkedIn</div><div class="cl-val">salaheddine-abbas13</div></div>
+        </a>
+        <a href="tel:+33783445724" class="contact-link">
+          <div class="cl-icon">📱</div>
+          <div><div class="cl-label">Téléphone</div><div class="cl-val">07 83 44 57 24</div></div>
+        </a>
+      </div>
+
+      <div class="addr-grid anim">
+        <div class="addr-card">
+          <h4>🏢 Domismart</h4>
+          <p>12j rue du Patis Tatelin<br>35700 Rennes</p>
+        </div>
+        <div class="addr-card">
+          <h4>🎓 ENSITECH</h4>
+          <p>1 Rue Saint-Sébastien<br>13006 Marseille</p>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="card anim" style="margin-bottom:1.5rem;">
+        <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem;">Informations candidat</div>
+        <div class="kv">
+          <div class="kv-row"><span class="kv-key">Nom &amp; Prénom</span><span class="kv-val">Abbas Salaheddine</span></div>
+          <div class="kv-row"><span class="kv-key">N° Candidat</span><span class="kv-val">02542582044</span></div>
+          <div class="kv-row"><span class="kv-key">Formation</span><span class="kv-val">BTS SIO SISR</span></div>
+          <div class="kv-row"><span class="kv-key">Session</span><span class="kv-val">2024 – 2026</span></div>
+          <div class="kv-row"><span class="kv-key">École</span><span class="kv-val">ENSITECH Marseille</span></div>
+          <div class="kv-row"><span class="kv-key">Entreprise</span><span class="kv-val">Domismart – Rennes</span></div>
+        </div>
+      </div>
+
+      <div class="card anim">
+        <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem;">Portfolio Wix (version précédente)</div>
+        <a href="https://salahabbas2003.wixsite.com/portfolio-abbassalah" target="_blank"
+           style="font-size:0.85rem;color:var(--mid);text-decoration:underline;word-break:break-all;">
+          salahabbas2003.wixsite.com/portfolio-abbassalah
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div style="height:80px;"></div>
+</div>
+
+<footer>
+  <div class="footer-left"><p>© 2025 Salaheddine Abbas — BTS SIO SISR · ENSITECH Marseille</p></div>
+  <div class="footer-right">
+    <a href="../index.html">Accueil</a>
+    <a href="https://www.linkedin.com/in/salaheddine-abbas13/" target="_blank">LinkedIn</a>
+    <a href="mailto:salah.abbas2003@gmail.com">Email</a>
+  </div>
+</footer>
+</div>
+<script src="../js/shared.js"></script>
+</body>
+</html>

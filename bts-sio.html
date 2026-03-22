@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BTS SIO | Portfolio – Salaheddine Abbas</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.bts-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
+@media(max-width:768px){ .bts-grid{ grid-template-columns:1fr; } }
+
+.skill-block { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:1.75rem; }
+.sb-h { font-family:'Syne',sans-serif; font-size:0.9rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent); margin-bottom:1.2rem; padding-bottom:0.75rem; border-bottom:1px solid var(--border); }
+
+.skill-row { margin-bottom:1rem; }
+.skill-row:last-child{ margin-bottom:0; }
+.sk-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem; }
+.sk-name { font-size:0.85rem; color:var(--text); }
+.sk-pct { font-size:0.75rem; color:var(--accent); font-weight:600; }
+.sk-bar { height:3px; background:rgba(255,255,255,0.07); border-radius:100px; overflow:hidden; }
+.sk-fill {
+  height:100%; border-radius:100px;
+  background: linear-gradient(90deg, var(--mid), var(--accent));
+  transform: scaleX(0); transform-origin:left;
+  transition: transform 1s cubic-bezier(0.4,0,0.2,1);
+}
+
+/* TCS mini-table */
+.tcs-table { width:100%; border-collapse:collapse; font-size:0.8rem; }
+.tcs-table th {
+  background:rgba(31,56,100,0.6); color:var(--light);
+  font-weight:600; font-size:0.72rem; letter-spacing:0.05em;
+  padding:0.6rem 0.75rem; text-align:left; border:1px solid var(--border);
+}
+.tcs-table td { padding:0.55rem 0.75rem; border:1px solid var(--border); color:var(--gray); vertical-align:middle; }
+.tcs-table tr:nth-child(even) td { background:rgba(255,255,255,0.02); }
+.tcs-table tr:hover td { background:rgba(77,163,255,0.04); }
+.tcs-table td:first-child { color:var(--text); font-weight:400; }
+.tcs-check { color:#4ade80; font-size:1rem; display:flex; flex-wrap:wrap; gap:2px; justify-content:center; }
+.tcs-check span { width:14px; height:14px; border-radius:3px; }
+.tcs-check .on { background:rgba(74,222,128,0.2); display:flex; align-items:center; justify-content:center; font-size:0.65rem; }
+.tcs-check .off { background:rgba(255,255,255,0.05); }
+.tcs-section td { background:rgba(68,114,196,0.15)!important; color:var(--light)!important; font-weight:600; font-size:0.78rem; text-align:center; }
+.tcs-period { font-size:0.75rem; color:var(--gray); white-space:nowrap; }
+</style>
+</head>
+<body>
+<script src="../js/nav.js"></script>
+<div class="page">
+<div class="container">
+
+  <div class="page-hero anim">
+    <p class="page-label">Diplôme</p>
+    <h1 class="page-title">BTS SIO <span>SISR</span></h1>
+    <p class="page-subtitle">Brevet de Technicien Supérieur — Services Informatiques aux Organisations, option Solutions d'Infrastructures, Systèmes et Réseaux. Session 2024-2026.</p>
+  </div>
+
+  <!-- Présentation du BTS -->
+  <div class="anim" style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:3rem;">
+    <div class="card">
+      <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:0.6rem;">Le diplôme</div>
+      <h3 style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--white);margin-bottom:0.6rem;">BTS SIO — Option SISR</h3>
+      <p style="font-size:0.85rem;color:var(--gray);line-height:1.7;">Le BTS SIO SISR forme des techniciens capables d'administrer, maintenir et sécuriser les infrastructures réseaux et systèmes d'une organisation. 2 ans en alternance à l'ENSITECH de Marseille.</p>
+    </div>
+    <div class="card">
+      <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:0.6rem;">Informations</div>
+      <div class="kv">
+        <div class="kv-row"><span class="kv-key">Établissement</span><span class="kv-val">ENSITECH Marseille</span></div>
+        <div class="kv-row"><span class="kv-key">Option</span><span class="kv-val">SISR ✓</span></div>
+        <div class="kv-row"><span class="kv-key">Session</span><span class="kv-val">2024 – 2026</span></div>
+        <div class="kv-row"><span class="kv-key">N° candidat</span><span class="kv-val">02542582044</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Compétences -->
+  <h2 style="font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;color:var(--white);margin-bottom:1.5rem;" class="anim">Compétences techniques</h2>
+  <div class="bts-grid anim">
+    <div class="skill-block">
+      <div class="sb-h">Systèmes &amp; Virtualisation</div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">Windows Server / Active Directory</span><span class="sk-pct">80%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.8"></div></div></div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">Linux (Ubuntu / Debian)</span><span class="sk-pct">70%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.7"></div></div></div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">PROXMOX / Virtualisation</span><span class="sk-pct">65%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.65"></div></div></div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">GLPI / ZABBIX / XIVO / ARTICA</span><span class="sk-pct">65%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.65"></div></div></div>
+    </div>
+    <div class="skill-block">
+      <div class="sb-h">Réseaux</div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">VLAN / Switch Netgear / Zyxell</span><span class="sk-pct">75%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.75"></div></div></div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">Wi-Fi (UniFi)</span><span class="sk-pct">70%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.7"></div></div></div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">Packet Tracer / Modèle OSI</span><span class="sk-pct">70%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.7"></div></div></div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">TCP/IP / Routage</span><span class="sk-pct">68%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.68"></div></div></div>
+    </div>
+    <div class="skill-block">
+      <div class="sb-h">Support &amp; Exploitation</div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">TeamViewer / Prise en main distante</span><span class="sk-pct">90%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.9"></div></div></div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">Odoo (Ticketing)</span><span class="sk-pct">85%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.85"></div></div></div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">Breeze POS Android</span><span class="sk-pct">85%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.85"></div></div></div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">Secureat / HACCP</span><span class="sk-pct">80%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.8"></div></div></div>
+    </div>
+    <div class="skill-block">
+      <div class="sb-h">Scripting &amp; Dev</div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">Bash / SH</span><span class="sk-pct">65%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.65"></div></div></div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">Python</span><span class="sk-pct">60%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.6"></div></div></div>
+      <div class="skill-row"><div class="sk-top"><span class="sk-name">PowerShell</span><span class="sk-pct">55%</span></div><div class="sk-bar"><div class="sk-fill" style="--pct:0.55"></div></div></div>
+    </div>
+  </div>
+
+  <!-- TCS -->
+  <h2 style="font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;color:var(--white);margin:3rem 0 1.5rem;" class="anim">Tableau de synthèse des compétences (TCS)</h2>
+  <div class="anim" style="overflow-x:auto;border-radius:var(--radius);border:1px solid var(--border);">
+    <table class="tcs-table">
+      <thead>
+        <tr>
+          <th style="min-width:240px;">Réalisation</th>
+          <th>Période</th>
+          <th style="min-width:70px;text-align:center;">Gérer patrimoine</th>
+          <th style="min-width:70px;text-align:center;">Répondre incidents</th>
+          <th style="min-width:70px;text-align:center;">Présence en ligne</th>
+          <th style="min-width:70px;text-align:center;">Mode projet</th>
+          <th style="min-width:70px;text-align:center;">Mettre à dispo</th>
+          <th style="min-width:70px;text-align:center;">Dev. professionnel</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td colspan="8" class="tcs-section">Réalisations en cours de formation</td></tr>
+        <tr><td>Développement de mon Portfolio</td><td class="tcs-period">09/09/2024 - 16/03/2026</td><td></td><td></td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td style="text-align:center;color:#4ade80;">✓</td></tr>
+        <tr><td>Installation VM : GLPI / ZABBIX / XIVO / ARTICA</td><td class="tcs-period">01/01/2025 - 16/03/2026</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td></td><td style="text-align:center;color:#4ade80;">✓</td></tr>
+        <tr><td>Configuration contrôleur WIFI via UNIFI</td><td class="tcs-period">09/10/2025</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Installation Active Directory &amp; réplication (Windows Server 2025 &amp; WIN 11)</td><td class="tcs-period">01/01/2025 - 01/05/2025</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td style="text-align:center;color:#4ade80;">✓</td></tr>
+        <tr><td>Configuration VLAN / SWITCH Netgear / ZYXELL</td><td class="tcs-period">01/01/2025 - 01/02/2025</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Initiation et certification Packet Tracer</td><td class="tcs-period">10/12/2024</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Création de fichiers</td><td class="tcs-period">Mars 2025</td><td></td><td></td><td></td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td></tr>
+        <tr><td>Configuration PROXMOX et Virtual Machine</td><td class="tcs-period">Fév. 2025</td><td></td><td></td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td></td></tr>
+        <tr><td>Modèle OSI - Explication VLAN</td><td class="tcs-period">09/09/2024 - 09/11/2024</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td></tr>
+        <tr><td colspan="8" class="tcs-section">Réalisations en milieu professionnel — 1ère année</td></tr>
+        <tr><td>Déploiement système de caisse Breeze – Subway</td><td class="tcs-period">01/12/2024 - 31/05/2025</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td style="text-align:center;color:#4ade80;">✓</td><td></td></tr>
+        <tr><td>Déploiement solution HACCP Secureat</td><td class="tcs-period">01/09/2024 - 26/05/2025</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td style="text-align:center;color:#4ade80;">✓</td><td></td></tr>
+        <tr><td>Support Informatique clients – Hotline</td><td class="tcs-period">01/09/2024 - 01/09/2025</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td></tr>
+        <tr><td>Ticketing via ODOO</td><td class="tcs-period">01/09/2024 - 01/09/2025</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td></td><td style="text-align:center;color:#4ade80;">✓</td></tr>
+        <tr><td colspan="8" class="tcs-section">Réalisations en milieu professionnel — 2ème année</td></tr>
+        <tr><td>Ticketing via ODOO</td><td class="tcs-period">01/09/2025 - 16/03/2026</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td></tr>
+        <tr><td>Support Informatique clients – Hotline</td><td class="tcs-period">01/09/2025 - 16/03/2026</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td></tr>
+        <tr><td>Déploiement solution HACCP Secureat</td><td class="tcs-period">01/09/2025 - 16/03/2026</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td style="text-align:center;color:#4ade80;">✓</td><td></td></tr>
+        <tr><td>Gestion Nouveau Système de caisse – Subway</td><td class="tcs-period">01/09/2025 - 16/03/2026</td><td style="text-align:center;color:#4ade80;">✓</td><td style="text-align:center;color:#4ade80;">✓</td><td></td><td></td><td style="text-align:center;color:#4ade80;">✓</td><td></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="height:80px;"></div>
+</div>
+
+<footer>
+  <div class="footer-left"><p>© 2025 Salaheddine Abbas — BTS SIO SISR · ENSITECH Marseille</p></div>
+  <div class="footer-right">
+    <a href="../index.html">Accueil</a>
+    <a href="https://www.linkedin.com/in/salaheddine-abbas13/" target="_blank">LinkedIn</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+</div>
+<script src="../js/shared.js"></script>
+<script>
+const skillObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      e.target.querySelectorAll('.sk-fill').forEach(b => {
+        b.style.transform = `scaleX(${getComputedStyle(b).getPropertyValue('--pct')})`;
+      });
+      skillObs.unobserve(e.target);
+    }
+  });
+},{threshold:0.3});
+document.querySelectorAll('.skill-block').forEach(el => skillObs.observe(el));
+</script>
+</body>
+</html>

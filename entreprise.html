@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entreprise | Portfolio – Salaheddine Abbas</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.ent-grid { display:grid; grid-template-columns:1.3fr 0.7fr; gap:3rem; align-items:start; }
+@media(max-width:900px){ .ent-grid{ grid-template-columns:1fr; } }
+
+.sidebar { display:flex; flex-direction:column; gap:1.25rem; position:sticky; top:calc(var(--nav-h)+1.5rem); }
+.sidebar-block { background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:1.5rem; }
+.sb-title { font-size:0.72rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); margin-bottom:1rem; }
+
+.solution-card {
+  background:var(--card); border:1px solid var(--border);
+  border-radius:var(--radius); padding:1.5rem;
+  display:flex; gap:1.1rem; align-items:flex-start;
+  transition: border-color 0.2s, transform 0.2s;
+  margin-bottom:1rem;
+}
+.solution-card:last-child { margin-bottom:0; }
+.solution-card:hover { border-color:var(--border2); transform:translateX(5px); }
+.sol-icon {
+  width:42px; height:42px; border-radius:9px;
+  background:rgba(77,163,255,0.1);
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.2rem; flex-shrink:0;
+}
+.sol-name { font-family:'Syne',sans-serif; font-size:0.95rem; font-weight:700; color:var(--white); margin-bottom:0.3rem; }
+.sol-desc { font-size:0.83rem; color:var(--gray); line-height:1.65; }
+
+/* Orgchart */
+.org { display:flex; flex-direction:column; align-items:center; gap:0; }
+.org-row { display:flex; gap:0.75rem; justify-content:center; position:relative; }
+.org-box {
+  background:var(--card2); border:1px solid var(--border);
+  border-radius:8px; padding:0.65rem 1rem; text-align:center;
+  min-width:130px;
+}
+.org-box.top { background:rgba(31,56,100,0.8); border-color:rgba(46,117,182,0.4); }
+.org-box.mid { background:rgba(46,117,182,0.15); border-color:rgba(46,117,182,0.3); }
+.org-box.me  { background:rgba(77,163,255,0.12); border-color:rgba(77,163,255,0.4); }
+.org-box.acc { background:rgba(55,86,35,0.3); border-color:rgba(100,150,60,0.3); }
+.org-name { font-family:'Syne',sans-serif; font-size:0.82rem; font-weight:700; color:var(--white); }
+.org-role { font-size:0.72rem; color:var(--gray); margin-top:0.1rem; }
+.org-line { width:1px; height:24px; background:var(--gray2); margin:0 auto; }
+.org-hline { display:flex; align-items:center; justify-content:center; position:relative; margin:0; }
+.org-hline::before {
+  content:''; position:absolute; top:50%;
+  left:50%; right:50%;
+  height:1px; background:var(--gray2);
+  transform:translateY(-50%);
+  transition: left 0.3s, right 0.3s;
+}
+
+/* Timeline years */
+.year-badge {
+  display:inline-block; font-size:0.72rem; font-weight:700;
+  letter-spacing:0.08em; color:var(--accent);
+  background:rgba(77,163,255,0.1); border:1px solid rgba(77,163,255,0.2);
+  padding:0.2rem 0.6rem; border-radius:4px; margin-bottom:0.5rem;
+}
+</style>
+</head>
+<body>
+<script src="../js/nav.js"></script>
+<div class="page">
+<div class="container">
+
+  <div class="page-hero anim">
+    <p class="page-label">Entreprise d'accueil</p>
+    <h1 class="page-title"><span>Domismart</span></h1>
+    <p class="page-subtitle">Solutions numériques pour les professionnels de la restauration franchisée. Siège à La Motte-d'Aigues (84) · Établissement à Rennes (35).</p>
+  </div>
+
+  <div class="ent-grid">
+
+    <!-- LEFT -->
+    <div>
+
+      <!-- Présentation -->
+      <h2 style="font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;color:var(--white);margin-bottom:1.2rem;" class="anim">Présentation</h2>
+      <div class="anim" style="font-size:0.93rem;color:var(--gray);line-height:1.85;margin-bottom:2.5rem;">
+        <p style="margin-bottom:1rem;"><strong style="color:var(--text)">Domismart</strong> est une entreprise française fondée en <strong style="color:var(--text)">mai 2020</strong>, spécialisée dans le développement et l'intégration de solutions technologiques destinées aux professionnels de la restauration, en particulier pour les réseaux de franchises.</p>
+        <p style="margin-bottom:1rem;">Enregistrée sous le numéro SIREN <strong style="color:var(--text)">883 053 167</strong>, son siège social est situé à <strong style="color:var(--text)">La Motte-d'Aigues (Vaucluse)</strong> avec un établissement secondaire à <strong style="color:var(--text)">Rennes</strong>.</p>
+        <p>L'entreprise accompagne les restaurateurs dans la gestion quotidienne de leurs établissements grâce à des outils numériques permettant d'améliorer la productivité, la traçabilité et la sécurité alimentaire.</p>
+      </div>
+
+      <!-- Solutions -->
+      <h2 style="font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;color:var(--white);margin-bottom:1.5rem;" class="anim">Solutions &amp; Services</h2>
+
+      <div class="anim">
+        <div class="solution-card">
+          <div class="sol-icon">🧪</div>
+          <div>
+            <div class="sol-name">Secureat — Gestion HACCP</div>
+            <div class="sol-desc">Application de numérisation des contrôles sanitaires obligatoires. Relevés de température, traçabilité alimentaire, génération automatique des documents réglementaires, impression d'étiquettes via imprimante Brother (Bluetooth / RJ45).</div>
+          </div>
+        </div>
+        <div class="solution-card">
+          <div class="sol-icon">🌡️</div>
+          <div>
+            <div class="sol-name">Sondes de température IoT</div>
+            <div class="sol-desc">Capteurs connectés pour la surveillance en temps réel des chambres froides et réfrigérateurs. Transmission automatique des données vers une plateforme centralisée avec alertes en cas d'anomalie.</div>
+          </div>
+        </div>
+        <div class="solution-card">
+          <div class="sol-icon">🖥️</div>
+          <div>
+            <div class="sol-name">Système de caisse Breeze (POS)</div>
+            <div class="sol-desc">Solution d'encaissement sur terminaux Android adaptée aux franchises. Gestion des ventes, produits, paiements, statistiques et intégration directe avec Uber Eats et Deliveroo.</div>
+          </div>
+        </div>
+        <div class="solution-card">
+          <div class="sol-icon">🔒</div>
+          <div>
+            <div class="sol-name">Sécurité des locaux</div>
+            <div class="sol-desc">Systèmes d'alarme et vidéosurveillance pour la protection des établissements contre les intrusions et le renforcement de la sécurité des locaux.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chronologie -->
+      <h2 style="font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;color:var(--white);margin:2.5rem 0 1.5rem;" class="anim">Chronologie</h2>
+      <div class="anim" style="display:flex;flex-direction:column;gap:1.2rem;">
+        <div class="card" style="padding:1.2rem 1.5rem;">
+          <div class="year-badge">2020</div>
+          <div style="font-size:0.88rem;color:var(--gray);">Création de Domismart par Maël Bigot et Guillaume Gachet.</div>
+        </div>
+        <div class="card" style="padding:1.2rem 1.5rem;">
+          <div class="year-badge">2022</div>
+          <div style="font-size:0.88rem;color:var(--gray);">300+ restaurants Subway équipés de la solution Domhygiene.</div>
+        </div>
+        <div class="card" style="padding:1.2rem 1.5rem;">
+          <div class="year-badge">2023</div>
+          <div style="font-size:0.88rem;color:var(--gray);">Participation aux salons Serbotel et Exp'Hotel. Lancement de nouvelles sondes IoT.</div>
+        </div>
+        <div class="card" style="padding:1.2rem 1.5rem;">
+          <div class="year-badge">2024</div>
+          <div style="font-size:0.88rem;color:var(--gray);">Refonte complète de Domhygiene → <strong style="color:var(--text)">Secureat</strong>. Déploiement national Breeze chez Subway.</div>
+        </div>
+        <div class="card" style="padding:1.2rem 1.5rem;">
+          <div class="year-badge">2025</div>
+          <div style="font-size:0.88rem;color:var(--gray);">Participation au salon Food Hotel Tech à Paris. Extension à de nouveaux réseaux de franchises.</div>
+        </div>
+      </div>
+
+      <!-- Organigramme -->
+      <h2 style="font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;color:var(--white);margin:2.5rem 0 1.5rem;" class="anim">Organisation de l'équipe</h2>
+      <div class="card anim" style="padding:2rem;">
+        <div class="org">
+          <div class="org-row"><div class="org-box top"><div class="org-name">Maël BIGOT</div><div class="org-role">Président</div></div></div>
+          <div class="org-line"></div>
+          <div class="org-row"><div class="org-box top"><div class="org-name">Guillaume GACHET</div><div class="org-role">Directeur Général</div></div></div>
+          <div class="org-line"></div>
+          <div class="org-row" style="gap:2rem;">
+            <div><div class="org-box mid"><div class="org-name">Adrien CHAMBRES</div><div class="org-role">Resp. Support / Hotline</div></div></div>
+            <div><div class="org-box acc"><div class="org-name">Cathy</div><div class="org-role">Comptabilité</div></div></div>
+          </div>
+          <div class="org-line" style="margin-left:calc(50% - 100px - 1rem);width:1px;height:24px;"></div>
+          <div class="org-row" style="gap:0.75rem;">
+            <div><div class="org-box mid"><div class="org-name">Enzo</div><div class="org-role">Technicien Hotline</div></div></div>
+            <div><div class="org-box mid"><div class="org-name">Hecham</div><div class="org-role">Technicien Hotline</div></div></div>
+            <div><div class="org-box me"><div class="org-name">Salaheddine</div><div class="org-role">Alternant Hotline</div></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: Sidebar -->
+    <div class="sidebar">
+      <div class="sidebar-block anim">
+        <div class="sb-title">Fiche identité</div>
+        <div class="kv">
+          <div class="kv-row"><span class="kv-key">SIREN</span><span class="kv-val">883 053 167</span></div>
+          <div class="kv-row"><span class="kv-key">Code NAF</span><span class="kv-val">47518</span></div>
+          <div class="kv-row"><span class="kv-key">Fondation</span><span class="kv-val">Mai 2020</span></div>
+          <div class="kv-row"><span class="kv-key">Siège</span><span class="kv-val">La Motte-d'Aigues (84)</span></div>
+          <div class="kv-row"><span class="kv-key">Annexe</span><span class="kv-val">Rennes (35)</span></div>
+          <div class="kv-row"><span class="kv-key">Secteur</span><span class="kv-val">Restauration franchisée</span></div>
+          <div class="kv-row"><span class="kv-key">Clients</span><span class="kv-val">300+ restaurants</span></div>
+        </div>
+      </div>
+      <div class="sidebar-block anim">
+        <div class="sb-title">Direction</div>
+        <div class="kv">
+          <div class="kv-row"><span class="kv-key">Président</span><span class="kv-val">Maël Bigot</span></div>
+          <div class="kv-row"><span class="kv-key">DG</span><span class="kv-val">Guillaume Gachet</span></div>
+          <div class="kv-row"><span class="kv-key">Resp. support</span><span class="kv-val">Adrien Chambres</span></div>
+          <div class="kv-row"><span class="kv-key">Contact</span><span class="kv-val">contact@domismart.com</span></div>
+        </div>
+      </div>
+      <div class="sidebar-block anim">
+        <div class="sb-title">Partenaires clients</div>
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.25rem;">
+          <span class="tech-pill">Subway France</span>
+          <span class="tech-pill">Uber Eats</span>
+          <span class="tech-pill">Deliveroo</span>
+          <span class="tech-pill">Brother</span>
+        </div>
+      </div>
+      <div class="sidebar-block anim">
+        <div class="sb-title">Mon poste</div>
+        <div class="kv">
+          <div class="kv-row"><span class="kv-key">Titre</span><span class="kv-val">Technicien Hotline</span></div>
+          <div class="kv-row"><span class="kv-key">Type</span><span class="kv-val">Alternance</span></div>
+          <div class="kv-row"><span class="kv-key">Rythme</span><span class="kv-val">3j entreprise / 2j école</span></div>
+          <div class="kv-row"><span class="kv-key">Durée</span><span class="kv-val">Sept. 2024 – Août 2026</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div style="height:80px;"></div>
+</div>
+
+<footer>
+  <div class="footer-left"><p>© 2025 Salaheddine Abbas — BTS SIO SISR · ENSITECH Marseille</p></div>
+  <div class="footer-right">
+    <a href="../index.html">Accueil</a>
+    <a href="https://www.linkedin.com/in/salaheddine-abbas13/" target="_blank">LinkedIn</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+</div>
+<script src="../js/shared.js"></script>
+</body>
+</html>

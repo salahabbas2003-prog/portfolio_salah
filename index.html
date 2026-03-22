@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accueil | Portfolio – Salaheddine Abbas</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+/* ── HERO ──────────────────────────────────────────────── */
+.hero {
+  min-height: calc(100vh - var(--nav-h));
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 80px 6% 60px;
+  position: relative;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-size: 0.75rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid rgba(77,163,255,0.25);
+  padding: 0.4rem 1rem; border-radius: 100px;
+  margin-bottom: 2.2rem;
+  animation: fadeUp 0.5s ease both;
+}
+.hero-eyebrow::before {
+  content: ''; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--accent);
+  animation: blink 2s infinite;
+}
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.25} }
+
+.hero-name {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(3.5rem, 9vw, 7.5rem);
+  font-weight: 800; line-height: 0.92; letter-spacing: -0.03em;
+  color: var(--white);
+  animation: fadeUp 0.5s 0.08s ease both;
+}
+.hero-name .accent { color: var(--accent); display: block; }
+
+.hero-role {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(0.9rem, 2vw, 1.2rem);
+  font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--mid); margin-top: 1.2rem;
+  animation: fadeUp 0.5s 0.16s ease both;
+}
+
+.hero-text {
+  max-width: 520px; font-size: 1rem; font-weight: 300;
+  color: var(--gray); line-height: 1.8;
+  margin-top: 1.8rem;
+  animation: fadeUp 0.5s 0.24s ease both;
+}
+
+.hero-btns {
+  display: flex; gap: 1rem; flex-wrap: wrap;
+  margin-top: 2.5rem;
+  animation: fadeUp 0.5s 0.32s ease both;
+}
+
+/* Stats bar */
+.hero-stats {
+  display: flex; gap: 0; margin-top: 5rem;
+  border-top: 1px solid var(--border);
+  padding-top: 2.5rem;
+  animation: fadeUp 0.5s 0.4s ease both;
+}
+.stat { flex: 1; padding-right: 2.5rem; border-right: 1px solid var(--border); margin-right: 2.5rem; }
+.stat:last-child { border-right: none; margin-right: 0; padding-right: 0; }
+.stat-n {
+  font-family: 'Syne', sans-serif;
+  font-size: 2.4rem; font-weight: 800;
+  color: var(--accent); line-height: 1;
+}
+.stat-l { font-size: 0.78rem; color: var(--gray); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 0.3rem; }
+
+/* Floating tech pills */
+.hero-pills {
+  position: absolute; right: 6%; top: 50%; transform: translateY(-50%);
+  display: flex; flex-direction: column; gap: 0.75rem;
+  animation: fadeUp 0.5s 0.48s ease both;
+}
+.hero-pill {
+  background: var(--card2); border: 1px solid var(--border);
+  border-radius: 8px; padding: 0.65rem 1.1rem;
+  font-size: 0.82rem; font-weight: 500; color: var(--text);
+  display: flex; align-items: center; gap: 0.6rem;
+  white-space: nowrap;
+}
+.hero-pill .pill-icon { font-size: 1rem; }
+
+@media (max-width: 900px) {
+  .hero-pills { display: none; }
+  .hero-stats { flex-wrap: wrap; gap: 1.5rem; }
+  .stat { flex: none; width: calc(50% - 0.75rem); border-right: none; margin-right: 0; padding-right: 0; }
+}
+
+/* ── NAV CARDS ─────────────────────────────────────────── */
+.nav-cards-section {
+  position: relative; z-index: 1;
+  padding: 80px 6%;
+  background: rgba(255,255,255,0.015);
+  border-top: 1px solid var(--border);
+}
+.nav-cards-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.8rem; font-weight: 800;
+  color: var(--white); margin-bottom: 0.5rem;
+}
+.nav-cards-sub { font-size: 0.9rem; color: var(--gray); margin-bottom: 3rem; }
+.nav-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+.nav-card {
+  display: block; text-decoration: none;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.8rem;
+  transition: transform 0.25s, border-color 0.25s, background 0.25s;
+  position: relative; overflow: hidden;
+}
+.nav-card::after {
+  content: '→';
+  position: absolute; bottom: 1.5rem; right: 1.5rem;
+  font-size: 1rem; color: var(--accent);
+  transform: translateX(-4px); opacity: 0;
+  transition: all 0.2s;
+}
+.nav-card:hover { transform: translateY(-5px); border-color: var(--border2); background: var(--card2); }
+.nav-card:hover::after { opacity: 1; transform: none; }
+.nc-icon {
+  width: 44px; height: 44px; border-radius: 10px;
+  background: rgba(77,163,255,0.1);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; margin-bottom: 1.2rem;
+}
+.nc-label {
+  font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 0.4rem;
+}
+.nc-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.05rem; font-weight: 700;
+  color: var(--white); margin-bottom: 0.5rem;
+}
+.nc-desc { font-size: 0.82rem; color: var(--gray); line-height: 1.65; }
+
+@media (max-width: 768px) { .nav-cards { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 500px) { .nav-cards { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<script src="js/nav-home.js"></script>
+<div class="page">
+
+  <!-- ── HERO ─────────────────────────────────────────────── -->
+  <section class="hero container" style="max-width:100%;padding-left:6%;padding-right:6%;">
+    <div class="hero-eyebrow">BTS SIO · Option SISR · 2024-2026</div>
+    <h1 class="hero-name">
+      <span class="accent">Salaheddine</span>
+      Abbas
+    </h1>
+    <p class="hero-role">Technicien Hotline · Infrastructures &amp; Réseaux</p>
+    <p class="hero-text">
+      Étudiant en alternance chez <strong style="color:var(--text);font-weight:500">Domismart</strong> à Rennes, 
+      spécialisé en déploiement de solutions informatiques, support technique 
+      et administration des systèmes pour les réseaux de franchises de restauration.
+    </p>
+    <div class="hero-btns">
+      <a href="pages/projets.html" class="btn btn-primary">Voir mes projets</a>
+      <a href="pages/parcours.html" class="btn btn-ghost">Mon parcours</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-n">2</div><div class="stat-l">Ans d'alternance</div></div>
+      <div class="stat"><div class="stat-n">2</div><div class="stat-l">Projets majeurs</div></div>
+      <div class="stat"><div class="stat-n">300+</div><div class="stat-l">Restaurants clients</div></div>
+      <div class="stat"><div class="stat-n">SISR</div><div class="stat-l">Option BTS SIO</div></div>
+    </div>
+
+    <div class="hero-pills">
+      <div class="hero-pill"><span class="pill-icon">🖥️</span> Déploiement POS Breeze</div>
+      <div class="hero-pill"><span class="pill-icon">🧪</span> Solution HACCP Secureat</div>
+      <div class="hero-pill"><span class="pill-icon">📞</span> Support Hotline Odoo</div>
+      <div class="hero-pill"><span class="pill-icon">🌐</span> VLAN · AD · Virtualisation</div>
+      <div class="hero-pill"><span class="pill-icon">🔧</span> TeamViewer · Android</div>
+    </div>
+  </section>
+
+  <!-- ── NAV CARDS ─────────────────────────────────────────── -->
+  <section class="nav-cards-section">
+    <div class="container">
+      <h2 class="nav-cards-title">Explorer le portfolio</h2>
+      <p class="nav-cards-sub">Découvrez mon parcours, mes projets et mes compétences.</p>
+      <div class="nav-cards">
+        <a href="pages/parcours.html" class="nav-card anim">
+          <div class="nc-icon">👤</div>
+          <div class="nc-label">Parcours</div>
+          <div class="nc-title">Mon parcours</div>
+          <p class="nc-desc">Formation, expériences professionnelles antérieures et présentation personnelle.</p>
+        </a>
+        <a href="pages/entreprise.html" class="nav-card anim">
+          <div class="nc-icon">🏢</div>
+          <div class="nc-label">Entreprise</div>
+          <div class="nc-title">Domismart</div>
+          <p class="nc-desc">Présentation de l'entreprise d'accueil, ses solutions et son organisation.</p>
+        </a>
+        <a href="pages/projets.html" class="nav-card anim">
+          <div class="nc-icon">🚀</div>
+          <div class="nc-label">Projets</div>
+          <div class="nc-title">Réalisations pro</div>
+          <p class="nc-desc">Les deux projets majeurs menés en alternance : Breeze et Secureat.</p>
+        </a>
+        <a href="pages/bts-sio.html" class="nav-card anim">
+          <div class="nc-icon">🎓</div>
+          <div class="nc-label">BTS SIO</div>
+          <div class="nc-title">BTS SIO SISR</div>
+          <p class="nc-desc">Présentation du diplôme, des compétences, du TCS et des réalisations en formation.</p>
+        </a>
+        <a href="pages/veille.html" class="nav-card anim">
+          <div class="nc-icon">📡</div>
+          <div class="nc-label">Veille</div>
+          <div class="nc-title">Veille technologique</div>
+          <p class="nc-desc">Suivi des évolutions en cybersécurité, réseaux, systèmes et restauration tech.</p>
+        </a>
+        <a href="pages/contact.html" class="nav-card anim">
+          <div class="nc-icon">✉️</div>
+          <div class="nc-label">Contact</div>
+          <div class="nc-title">Me contacter</div>
+          <p class="nc-desc">Email, LinkedIn, téléphone et adresses de formation et d'entreprise.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer>
+    <div class="footer-left"><p>© 2025 Salaheddine Abbas — BTS SIO SISR · ENSITECH Marseille</p></div>
+    <div class="footer-right">
+      <a href="https://www.linkedin.com/in/salaheddine-abbas13/" target="_blank">LinkedIn</a>
+      <a href="mailto:salah.abbas2003@gmail.com">Email</a>
+      <a href="pages/contact.html">Contact</a>
+    </div>
+  </footer>
+</div>
+<script src="js/shared.js"></script>
+</body>
+</html>

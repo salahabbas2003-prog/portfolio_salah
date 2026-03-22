@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veille | Portfolio – Salaheddine Abbas</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.veille-card {
+  background:var(--card); border:1px solid var(--border);
+  border-radius:var(--radius); padding:1.75rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.veille-card:hover { border-color:var(--border2); transform:translateY(-4px); }
+.vc-top { display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:1rem; }
+.vc-icon { width:42px; height:42px; border-radius:9px; background:rgba(77,163,255,0.1); display:flex; align-items:center; justify-content:center; font-size:1.2rem; }
+.vc-tag { font-size:0.7rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); background:rgba(77,163,255,0.08); border:1px solid rgba(77,163,255,0.2); padding:0.2rem 0.6rem; border-radius:4px; }
+.vc-title { font-family:'Syne',sans-serif; font-size:1rem; font-weight:700; color:var(--white); margin-bottom:0.6rem; line-height:1.3; }
+.vc-desc { font-size:0.85rem; color:var(--gray); line-height:1.75; margin-bottom:1rem; }
+.vc-sources { display:flex; flex-wrap:wrap; gap:0.4rem; }
+.vc-src { font-size:0.72rem; color:var(--gray2); border:1px solid var(--border); padding:0.18rem 0.55rem; border-radius:4px; }
+</style>
+</head>
+<body>
+<script src="../js/nav.js"></script>
+<div class="page">
+<div class="container">
+
+  <div class="page-hero anim">
+    <p class="page-label">Veille technologique</p>
+    <h1 class="page-title">Rester à la <span>pointe</span></h1>
+    <p class="page-subtitle">La veille est une compétence clé en SISR. Je m'informe régulièrement sur les évolutions des systèmes, réseaux, cybersécurité et solutions métier pour rester efficace en entreprise.</p>
+  </div>
+
+  <div class="grid-3" style="margin-bottom:3rem;">
+    <div class="veille-card anim">
+      <div class="vc-top">
+        <div class="vc-icon">🔐</div>
+        <span class="vc-tag">Cybersécurité</span>
+      </div>
+      <div class="vc-title">Sécurité des réseaux d'entreprise</div>
+      <div class="vc-desc">Suivi des vulnérabilités récentes (CVE), bonnes pratiques de segmentation réseau (VLAN), gestion des pare-feu, contrôle d'accès et sécurisation des postes en environnement professionnel.</div>
+      <div class="vc-sources">
+        <span class="vc-src">ANSSI</span>
+        <span class="vc-src">CVE Details</span>
+        <span class="vc-src">Zataz.com</span>
+        <span class="vc-src">Korben</span>
+      </div>
+    </div>
+
+    <div class="veille-card anim">
+      <div class="vc-top">
+        <div class="vc-icon">☁️</div>
+        <span class="vc-tag">Systèmes</span>
+      </div>
+      <div class="vc-title">Virtualisation &amp; Cloud</div>
+      <div class="vc-desc">Évolutions de PROXMOX, nouvelles fonctionnalités de Windows Server, montée en puissance des solutions hybrides cloud/on-premise et des conteneurs (Docker, LXC).</div>
+      <div class="vc-sources">
+        <span class="vc-src">Proxmox Wiki</span>
+        <span class="vc-src">Microsoft Docs</span>
+        <span class="vc-src">IT-Connect.fr</span>
+      </div>
+    </div>
+
+    <div class="veille-card anim">
+      <div class="vc-top">
+        <div class="vc-icon">🌐</div>
+        <span class="vc-tag">Réseaux</span>
+      </div>
+      <div class="vc-title">Infrastructure réseau</div>
+      <div class="vc-desc">Suivi des protocoles réseau (IPv6, SD-WAN), nouvelles normes Wi-Fi (Wi-Fi 6E/7), évolution des solutions de supervision réseau et mises à jour Cisco IOS.</div>
+      <div class="vc-sources">
+        <span class="vc-src">Cisco Blog</span>
+        <span class="vc-src">NetworkWorld</span>
+        <span class="vc-src">IT-Connect.fr</span>
+      </div>
+    </div>
+
+    <div class="veille-card anim">
+      <div class="vc-top">
+        <div class="vc-icon">📊</div>
+        <span class="vc-tag">Supervision</span>
+      </div>
+      <div class="vc-title">Outils ITSM &amp; supervision</div>
+      <div class="vc-desc">Mises à jour GLPI et ZABBIX, nouvelles pratiques ITSM pour la gestion du parc informatique et des incidents. Exploration des intégrations avec des systèmes de ticketing modernes.</div>
+      <div class="vc-sources">
+        <span class="vc-src">GLPI Forum</span>
+        <span class="vc-src">Zabbix Docs</span>
+        <span class="vc-src">ITIL Foundation</span>
+      </div>
+    </div>
+
+    <div class="veille-card anim">
+      <div class="vc-top">
+        <div class="vc-icon">🍽️</div>
+        <span class="vc-tag">Restauration tech</span>
+      </div>
+      <div class="vc-title">Innovation en restauration</div>
+      <div class="vc-desc">Veille sur les solutions POS nouvelle génération, HACCP numérique et IoT alimentaire pour anticiper les demandes clients de Domismart et rester expert des solutions déployées.</div>
+      <div class="vc-sources">
+        <span class="vc-src">Food Hotel Tech</span>
+        <span class="vc-src">CHD Expert</span>
+        <span class="vc-src">Néorestauration</span>
+      </div>
+    </div>
+
+    <div class="veille-card anim">
+      <div class="vc-top">
+        <div class="vc-icon">📜</div>
+        <span class="vc-tag">Certifications</span>
+      </div>
+      <div class="vc-title">Montée en compétences</div>
+      <div class="vc-desc">Préparation aux certifications réseau Cisco (CCNA), suivi des évolutions du référentiel BTS SIO et veille sur les certifications ITIL pour l'administration de systèmes d'information.</div>
+      <div class="vc-sources">
+        <span class="vc-src">Cisco NetAcad</span>
+        <span class="vc-src">OpenClassrooms</span>
+        <span class="vc-src">Udemy</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="height:60px;"></div>
+</div>
+
+<footer>
+  <div class="footer-left"><p>© 2025 Salaheddine Abbas — BTS SIO SISR · ENSITECH Marseille</p></div>
+  <div class="footer-right">
+    <a href="../index.html">Accueil</a>
+    <a href="https://www.linkedin.com/in/salaheddine-abbas13/" target="_blank">LinkedIn</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+</div>
+<script src="../js/shared.js"></script>
+</body>
+</html>
